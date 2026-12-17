@@ -1,0 +1,15 @@
+{
+  "restaurante": "Sabor do Ceará",
+  "horario": {"abre": "11:00", "fecha": "23:00"},
+  "taxa_entrega": 6.0,
+  "itens": [
+    {"id": "baiao", "nome": "Baião de dois", "categoria": "Pratos", "preco": 32.9, "descricao": "Arroz, feijão verde, queijo coalho e nata", "disponivel": true},
+    {"id": "carne-sol", "nome": "Carne de sol com macaxeira", "categoria": "Pratos", "preco": 45.0, "descricao": "Serve 1 pessoa, acompanha manteiga da terra", "disponivel": true},
+    {"id": "peixe", "nome": "Peixe ao molho de camarão", "categoria": "Pratos", "preco": 52.5, "descricao": "Pescada amarela com arroz e pirão", "disponivel": false},
+    {"id": "tapioca", "nome": "Tapioca de queijo coalho", "categoria": "Lanches", "preco": 14.0, "descricao": "Tapioca recheada com queijo coalho", "disponivel": true},
+    {"id": "cuscuz", "nome": "Cuscuz com ovo", "categoria": "Lanches", "preco": 12.5, "descricao": "Cuscuz nordestino com ovo e manteiga", "disponivel": true},
+    {"id": "caju", "nome": "Suco de caju", "categoria": "Bebidas", "preco": 9.0, "descricao": "Copo de 500 ml", "disponivel": true},
+    {"id": "cajuina", "nome": "Cajuína", "categoria": "Bebidas", "preco": 7.5, "descricao": "Garrafa de 350 ml", "disponivel": true},
+    {"id": "cocada", "nome": "Cocada de forno", "categoria": "Sobremesas", "preco": 8.0, "descricao": "Fatia", "disponivel": true}
+  ]
+}
